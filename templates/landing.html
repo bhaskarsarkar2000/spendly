@@ -98,4 +98,61 @@
     </div>
 </section>
 
+<div id="video-modal" class="video-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="How Spendly works">
+    <div class="video-modal-content">
+        <button type="button" class="video-modal-close" aria-label="Close video">&times;</button>
+        <div class="video-modal-frame">
+            <iframe
+                id="video-modal-iframe"
+                src=""
+                title="How Spendly works"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen></iframe>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
+
+{% block scripts %}
+<script>
+(function () {
+    const modal = document.getElementById('video-modal');
+    if (!modal) return;
+
+    const iframe = document.getElementById('video-modal-iframe');
+    const closeBtn = modal.querySelector('.video-modal-close');
+    const VIDEO_URL = 'https://www.youtube.com/embed/dQw4w9WgXcQ';
+
+    let openBtn = null;
+    document.querySelectorAll('a.btn-hero, button.btn-hero').forEach(function (el) {
+        if (el.textContent.trim() === 'See how it works') openBtn = el;
+    });
+    if (!openBtn) return;
+
+    function openModal(e) {
+        if (e) e.preventDefault();
+        iframe.src = VIDEO_URL;
+        modal.classList.add('is-open');
+        modal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+        iframe.src = '';
+        modal.classList.remove('is-open');
+        modal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+    }
+
+    openBtn.addEventListener('click', openModal);
+    closeBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', function (e) {
+        if (e.target === modal) closeModal();
+    });
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && modal.classList.contains('is-open')) closeModal();
+    });
+})();
+</script>
 {% endblock %}
