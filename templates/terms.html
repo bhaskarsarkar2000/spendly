@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+
+{% block title %}Terms and Conditions — Spendly{% endblock %}
+
+{% block content %}
+
+<section class="legal-page">
+    <div class="legal-inner">
+        <div class="legal-header">
+            <div class="legal-badge">Legal</div>
+            <h1 class="legal-title">Terms and <em>Conditions</em></h1>
+            <p class="legal-meta">Last updated: May 7, 2026</p>
+        </div>
+
+        <div class="legal-body">
+            <p class="legal-lead">
+                Welcome to Spendly. These terms govern your use of our personal expense tracking
+                service. By creating an account or using Spendly, you agree to be bound by the terms
+                set out below. Please read them carefully.
+            </p>
+
+            <h2 class="legal-section-title">Acceptance of Terms</h2>
+            <p>
+                By accessing or using Spendly, you confirm that you are at least 13 years old and that
+                you accept these terms in full. If you do not agree, please do not use the service.
+                We may update these terms from time to time, and continued use after an update means
+                you accept the revised terms.
+            </p>
+
+            <h2 class="legal-section-title">Your Account</h2>
+            <p>You are responsible for the account you create:</p>
+            <ul class="legal-list">
+                <li>Keep your password confidential and do not share your login with others.</li>
+                <li>Provide accurate registration information and keep it up to date.</li>
+                <li>Notify us promptly if you suspect any unauthorised use of your account.</li>
+                <li>You are responsible for all activity that takes place under your account.</li>
+            </ul>
+
+            <h2 class="legal-section-title">Acceptable Use</h2>
+            <p>When using Spendly, you agree not to:</p>
+            <ul class="legal-list">
+                <li>Use the service for any unlawful purpose or in breach of any applicable law.</li>
+                <li>Attempt to access another user's account or data.</li>
+                <li>Probe, scan, or test the vulnerability of the service or bypass any security measures.</li>
+                <li>Upload malicious code or interfere with the normal operation of the service.</li>
+                <li>Use automated tools to scrape, copy, or overload the service.</li>
+            </ul>
+
+            <h2 class="legal-section-title">Your Content</h2>
+            <p>
+                The expenses, notes, and other information you log remain yours. You grant Spendly a
+                limited licence to store and process this content solely to provide the service to you
+                — for example, to display your transactions, generate summaries, and back up your
+                data. We will not use your expense entries for advertising or sell them to third parties.
+            </p>
+
+            <h2 class="legal-section-title">Service Availability</h2>
+            <p>
+                We work to keep Spendly available and reliable, but the service is provided "as is"
+                without warranties of any kind. We may modify, suspend, or discontinue parts of the
+                service at any time, and we are not liable for any temporary unavailability,
+                maintenance windows, or data import or export delays.
+            </p>
+
+            <h2 class="legal-section-title">Termination</h2>
+            <p>
+                You may close your account at any time. We may suspend or terminate accounts that
+                breach these terms or that pose a risk to the service or other users. On termination,
+                your access to the service will end and your data will be removed in line with our
+                <a class="legal-link" href="{{ url_for('privacy') }}">Privacy Policy</a>.
+            </p>
+
+            <h2 class="legal-section-title">Contact Us</h2>
+            <p>
+                Questions about these terms? Reach out at
+                <a class="legal-link" href="mailto:support@spendly.app">support@spendly.app</a>
+                and we'll get back to you within a few business days.
+            </p>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

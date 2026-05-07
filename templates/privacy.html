@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+
+{% block title %}Privacy Policy — Spendly{% endblock %}
+
+{% block content %}
+
+<section class="legal-page">
+    <div class="legal-inner">
+        <div class="legal-header">
+            <div class="legal-badge">Legal</div>
+            <h1 class="legal-title">Privacy <em>Policy</em></h1>
+            <p class="legal-meta">Last updated: May 7, 2026</p>
+        </div>
+
+        <div class="legal-body">
+            <p class="legal-lead">
+                Your privacy matters. This policy explains what information Spendly collects when you
+                track expenses with us, how we use it, and the choices you have. By using Spendly, you
+                agree to the practices described below.
+            </p>
+
+            <h2 class="legal-section-title">Data We Collect</h2>
+            <p>We keep data collection minimal and limited to what's needed to run the service:</p>
+            <ul class="legal-list">
+                <li><strong>Account information</strong> — your name, email address, and a hashed password when you register.</li>
+                <li><strong>Expense data</strong> — the transactions you log, including amount, category, date, and any description you add.</li>
+                <li><strong>Usage information</strong> — basic technical data such as browser type, device type, and pages visited, used to keep the app reliable.</li>
+            </ul>
+
+            <h2 class="legal-section-title">How We Use Your Data</h2>
+            <p>We use the information we collect to:</p>
+            <ul class="legal-list">
+                <li>Provide the core expense tracking features — saving, displaying, and summarising your transactions.</li>
+                <li>Authenticate you and keep your account secure.</li>
+                <li>Generate the category breakdowns and monthly summaries shown inside your account.</li>
+                <li>Diagnose issues and improve the app's reliability.</li>
+            </ul>
+            <p>We do not sell your data, and we do not use your expense entries for advertising.</p>
+
+            <h2 class="legal-section-title">Data Storage</h2>
+            <p>
+                Your account and expense records are stored in a secured database. Passwords are stored
+                only as cryptographic hashes — we never see or store them in plain text. We retain your
+                data for as long as your account is active. You can ask us to delete your account and
+                associated data at any time, after which it will be removed from our active systems.
+            </p>
+
+            <h2 class="legal-section-title">Third Party Services</h2>
+            <p>
+                Spendly uses a small number of third-party services to operate, such as a hosting
+                provider for the application and database. These providers process data on our behalf
+                under their own privacy and security commitments, and only access what is needed to
+                deliver their service. We do not share your personal expense data with advertisers
+                or analytics brokers.
+            </p>
+
+            <h2 class="legal-section-title">Contact Us</h2>
+            <p>
+                If you have questions about this policy, want to access or delete your data, or want to
+                raise a privacy concern, reach out at
+                <a class="legal-link" href="mailto:privacy@spendly.app">privacy@spendly.app</a>.
+                We aim to respond within a few business days.
+            </p>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
